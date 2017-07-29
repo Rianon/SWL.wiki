@@ -1,0 +1,1 @@
+["[SWL] Advanced Computer Terminal" on CurseForge](https://tsw.curseforge.com/projects/swl-advanced-computer-terminal)
