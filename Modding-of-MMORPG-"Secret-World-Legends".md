@@ -1,0 +1,2 @@
+Hi.
+My name is Rianon (that's right, I don't like my ID name and I use it only when must to). And this is a wiki about modding of Secret World Legends, a MMORPG game which plot may be described in two statements. First: every conspirology theory, every urban legend - is true. True, that only secret societies knows, and you is one of them. Even "Them", that's more authentic. And second: Apocalipsis (not biblical one, but may be even worse) is began.
